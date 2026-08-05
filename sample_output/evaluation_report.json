@@ -1,0 +1,81 @@
+[
+  {
+    "vendor_name": "AquaTech Engineering Nigeria",
+    "scores": {
+      "specific_experience": 15,
+      "methodology": 22,
+      "key_personnel": 24,
+      "knowledge_transfer": 7,
+      "national_participation": 8
+    },
+    "justifications": {
+      "specific_experience": "Limited public-sector/World Bank track record; mostly private-sector contracts.",
+      "methodology": "Standard turnkey delivery is workable but lacks site-specific survey detail seen in stronger bids.",
+      "key_personnel": "Adequate team size but only one named engineer with moderate experience.",
+      "knowledge_transfer": "No structured training proposed, only an operating manual \u2014 weakest among bidders on this criterion.",
+      "national_participation": "60% local labor sourcing, moderate local content."
+    },
+    "financial_proposal_ngn": 52000000,
+    "key_risks_or_gaps": [
+      "Only 1-year warranty",
+      "No structured knowledge transfer plan",
+      "Thin public-sector track record"
+    ],
+    "technical_score_total": 76,
+    "compliance_status": "PASS",
+    "source_file": "AquaTech_Engineering_Nigeria_Bid.pdf",
+    "extracted_char_count": 1137
+  },
+  {
+    "vendor_name": "Delta Water & Power Ltd",
+    "scores": {
+      "specific_experience": 18,
+      "methodology": 27,
+      "key_personnel": 28,
+      "knowledge_transfer": 9,
+      "national_participation": 9
+    },
+    "justifications": {
+      "specific_experience": "18 completed contracts incl. 4 World Bank-financed, two at comparable multi-state scale \u2014 strongest experience in the pool.",
+      "methodology": "Independent hydrogeological survey, solar yield modeling, and a 3-year warranty with a local spares depot is the most rigorous approach submitted.",
+      "key_personnel": "Senior COREN engineer (14 yrs), certified solar specialist, and a dedicated M&E officer is the strongest team submitted.",
+      "knowledge_transfer": "5-day training-of-trainers plus multilingual materials is the most comprehensive knowledge transfer plan.",
+      "national_participation": "90% local labor and a new local spare-parts depot with local hires is the strongest local-content commitment."
+    },
+    "financial_proposal_ngn": 68000000,
+    "key_risks_or_gaps": [
+      "Highest-priced bid of the three",
+      "Longer team mobilization implied by scope of survey work"
+    ],
+    "technical_score_total": 91,
+    "compliance_status": "PASS",
+    "source_file": "Delta_Water_Power_Ltd_Bid.pdf",
+    "extracted_char_count": 1633
+  },
+  {
+    "vendor_name": "Sahel Solar Systems Ltd",
+    "scores": {
+      "specific_experience": 17,
+      "methodology": 26,
+      "key_personnel": 27,
+      "knowledge_transfer": 8,
+      "national_participation": 9
+    },
+    "justifications": {
+      "specific_experience": "11 prior installations incl. 2 World Bank contracts demonstrates strong, directly relevant experience.",
+      "methodology": "Clear phased work plan with defined timeline and a 6-month maintenance warranty; lacks independent solar yield modeling.",
+      "key_personnel": "COREN-registered engineer with 9 years' relevant experience plus certified technicians is a solid team.",
+      "knowledge_transfer": "3-day training workshop is useful but shorter/less structured than best-practice proposals.",
+      "national_participation": "85% local labor sourcing and local fabrication is strong local content."
+    },
+    "financial_proposal_ngn": 58500000,
+    "key_risks_or_gaps": [
+      "No mention of spare-parts stocking plan",
+      "Warranty shorter than top competitor"
+    ],
+    "technical_score_total": 87,
+    "compliance_status": "PASS",
+    "source_file": "Sahel_Solar_Systems_Ltd_Bid.pdf",
+    "extracted_char_count": 1488
+  }
+]
